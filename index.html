@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#852400",
+                    "outline-variant": "#e6beb2",
+                    "surface-tint": "#ae3100",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#eae7e7",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "inverse-on-surface": "#f3f0f0",
+                    "on-primary-container": "#fffbff",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-background": "#1b1c1c",
+                    "secondary-container": "#48c1fe",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "inverse-primary": "#ffb59f",
+                    "background": "#fcf9f8",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#c9a841",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e4e2e1",
+                    "on-primary-fixed": "#3a0a00",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#004d6b",
+                    "on-surface-variant": "#5c4038",
+                    "surface-container-low": "#f6f3f2",
+                    "outline": "#916f66",
+                    "secondary-fixed": "#c5e7ff",
+                    "on-secondary-fixed-variant": "#004c6a",
+                    "surface-container-highest": "#e4e2e1",
+                    "primary": "#aa3000",
+                    "on-tertiary-container": "#4f3d00",
+                    "tertiary": "#735c00",
+                    "primary-fixed": "#ffdbd0",
+                    "surface-container": "#f0eded",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#80cfff",
+                    "surface": "#fcf9f8",
+                    "tertiary-fixed-dim": "#e6c359",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#fcf9f8",
+                    "on-surface": "#1b1c1c",
+                    "on-secondary-fixed": "#001e2d",
+                    "tertiary-fixed": "#ffe088",
+                    "secondary": "#00658c",
+                    "primary-container": "#d53e00",
+                    "primary-fixed-dim": "#ffb59f",
+                    "inverse-surface": "#303030"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "horizontal_padding_mobile": "20px",
+                    "xxl": "48px",
+                    "lg": "24px",
+                    "xl": "32px",
+                    "horizontal_padding": "64px",
+                    "sm": "12px",
+                    "base": "4px",
+                    "xs": "8px",
+                    "container_max_width": "1440px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Nunito Sans"],
+                    "display-xl-mobile": ["Nunito Sans"],
+                    "headline-lg": ["Nunito Sans"],
+                    "display-xl": ["Nunito Sans"],
+                    "body-md": ["Nunito Sans"],
+                    "headline-lg-mobile": ["Nunito Sans"],
+                    "label-sm": ["Nunito Sans"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "29px", "fontWeight": "800"}],
+                    "display-xl-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                    "headline-lg": ["28px", {"lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                    "display-xl": ["32px", {"lineHeight": "38.4px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "16.1px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["22px", {"lineHeight": "26px", "fontWeight": "800"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            background-color: #fcf9f8;
+            color: #1b1c1c;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .custom-glow {
+            box-shadow: 0px 4px 20px rgba(170, 169, 169, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface dark:bg-surface-container-high shadow-[0px_4px_20px_rgba(170,169,169,0.25)] h-[64px]">
+<div class="max-w-container_max_width mx-auto px-horizontal_padding flex items-center justify-between h-full">
+<div class="font-headline-md text-headline-md font-extrabold text-on-surface dark:text-inverse-on-surface">DESIGN.PORTFOLIO</div>
+<nav class="hidden md:flex items-center gap-xl">
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 font-label-sm text-label-sm" href="#">Work</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant transition-colors duration-200 hover:text-primary dark:hover:text-primary-fixed-dim font-label-sm text-label-sm" href="#">Expertise</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant transition-colors duration-200 hover:text-primary dark:hover:text-primary-fixed-dim font-label-sm text-label-sm" href="#">About</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant transition-colors duration-200 hover:text-primary dark:hover:text-primary-fixed-dim font-label-sm text-label-sm" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="bg-primary hover:brightness-110 text-on-primary font-bold py-2 px-6 rounded-full transition-all active:scale-95 font-label-sm text-label-sm">
+                    Let's Talk
+                </button>
+</div>
+</div>
+</header>
+<main class="pt-[64px] max-w-container_max_width mx-auto min-h-screen">
+<!-- Hero Section -->
+<section class="px-horizontal_padding pt-xl pb-xxl">
+<div class="w-full h-[500px] rounded-[10px] overflow-hidden custom-glow relative group">
+<img alt="Project Hero Image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A wide-angle, cinematic view of a sleek mobile application interface displayed on a high-resolution tablet, resting on a minimalist concrete desk. The lighting is bright and airy, reflecting a professional light-mode aesthetic with soft shadows and clean lines. The primary color palette features bold orange accents against a pristine white and light gray background. The scene evokes a sense of modern precision and creative playfulness in a high-end design studio environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCdFVzB-7nhHVmNroGmsn7i3_zhXI8f_hxgG7PO3nToG7Iveh1Gdd-gxc3qrXvC_VThYaPs1tItXw2JfNKQwoY6BXIhcmVVWD2GDBwB91RrMBZX8JkGxjZDOm0NiesVB4s9lx2nZ0j3wVTKDLTR9H0zpakm6vrO_bBXbHXz3-9k5dYl64STIxpEZuqeHphfIHCDJqK4rK07m_je-NivqAPmLijEP4QFDAgQxDs0cKrOTfhroSduKZdlclSJsXFh2bbgPZvm9Xqjc3-"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none"></div>
+</div>
+</section>
+<!-- Project Info & Content -->
+<section class="px-horizontal_padding grid grid-cols-1 md:grid-cols-12 gap-xxl pb-xxl">
+<!-- Left Column: Details -->
+<div class="md:col-span-8 flex flex-col gap-xl">
+<div class="flex flex-col gap-sm">
+<h1 class="font-display-xl text-display-xl text-on-surface">Neon Horizon: Future of Collectibles</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">
+                        A comprehensive digital ecosystem designed for hobbyist collectors. The challenge was to balance the vibrant, often chaotic nature of limited-edition packaging with a professional, gallery-style interface. We focused on tactile interactions and a "vault-like" security feel for the marketplace integration, ensuring that each collectible is presented with the reverence it deserves.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-md">
+<button class="bg-[#FC4C02] text-white px-xl py-3 rounded-full font-bold flex items-center gap-xs hover:brightness-110 transition-all active:scale-95 shadow-lg shadow-primary/20">
+                        Visit Live Site
+                        <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="border-2 border-secondary text-secondary px-xl py-3 rounded-full font-bold hover:bg-secondary/5 transition-all active:scale-95">
+                        Download Case Study
+                    </button>
+</div>
+<!-- Bento Grid Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg mt-xl">
+<div class="bg-surface-container-low p-xl rounded-[10px] custom-glow border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary mb-sm" style="font-variation-settings: 'FILL' 1;">insights</span>
+<h3 class="font-headline-md text-headline-md mb-xs text-on-surface">The Vision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">To create a digital space that feels as tangible and premium as the physical products it showcases.</p>
+</div>
+<div class="bg-surface-container-low p-xl rounded-[10px] custom-glow border border-outline-variant/30">
+<span class="material-symbols-outlined text-secondary mb-sm" style="font-variation-settings: 'FILL' 1;">user_attributes</span>
+<h3 class="font-headline-md text-headline-md mb-xs text-on-surface">The User</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">High-intent collectors looking for authentication, rarity tracking, and a seamless global trade experience.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Tech Stack & Metadata -->
+<div class="md:col-span-4 flex flex-col gap-xl">
+<div class="bg-white p-xl rounded-[10px] custom-glow border border-outline-variant/20">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-lg">Tech Stack</h4>
+<div class="flex flex-col gap-sm">
+<!-- Tech Tiles -->
+<div class="flex items-center gap-sm bg-surface-container-lowest p-sm rounded-[10px] border border-outline-variant/10">
+<div class="w-10 h-10 bg-primary/10 rounded-[10px] flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+</div>
+<span class="font-label-sm text-[12px] font-bold text-on-surface">Next.js 14</span>
+</div>
+<div class="flex items-center gap-sm bg-surface-container-lowest p-sm rounded-[10px] border border-outline-variant/10">
+<div class="w-10 h-10 bg-secondary/10 rounded-[10px] flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="palette">palette</span>
+</div>
+<span class="font-label-sm text-[12px] font-bold text-on-surface">Tailwind CSS</span>
+</div>
+<div class="flex items-center gap-sm bg-surface-container-lowest p-sm rounded-[10px] border border-outline-variant/10">
+<div class="w-10 h-10 bg-tertiary/10 rounded-[10px] flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="database">database</span>
+</div>
+<span class="font-label-sm text-[12px] font-bold text-on-surface">Supabase DB</span>
+</div>
+<div class="flex items-center gap-sm bg-surface-container-lowest p-sm rounded-[10px] border border-outline-variant/10">
+<div class="w-10 h-10 bg-on-surface-variant/10 rounded-[10px] flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="animation">animation</span>
+</div>
+<span class="font-label-sm text-[12px] font-bold text-on-surface">Framer Motion</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-xl rounded-[10px] custom-glow border border-outline-variant/20 flex flex-col gap-md">
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Project Category</span>
+<span class="font-label-sm text-label-sm font-bold text-primary">UI/UX Design</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Client</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Horizon Labs</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Duration</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">4 Months</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Project Gallery Section -->
+<section class="px-horizontal_padding pb-xxl grid grid-cols-12 gap-lg">
+<div class="col-span-12 md:col-span-7 h-[400px] rounded-[10px] overflow-hidden custom-glow">
+<img alt="Gallery Image 1" class="w-full h-full object-cover" data-alt="A detailed close-up of a digital product dashboard showing intricate data visualizations and smooth typography on a high-definition monitor. The lighting is soft and ambient, casting a warm glow across a modern workstation. The UI design features a clean white background with vibrant blue and orange highlights, maintaining a professional yet playful aesthetic. The composition emphasizes the high-quality textures and precise alignments of a premium user interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClB-dnQpZk1gzvsUHZwEqnyqu4disHalrpmeMbmEGcAqAbyJr_2pCFTwsPsUIdj0CxXx5mGlqDAPDyRzyNhwXgUJIHsHF7bgNvJHjbNaSCz2EnpvSA9a_BPzo2GCrn73thMWl7sNtTGjuBfanO2-RLcTDzbO-7ClVx9R7Hgs8r4AgX6LQ5KBj_15306tz6LqeHY0HStsN8PtGtckudFffFN4rnXH3cXdwuAJxbgkQ0sHpT6Xbb7cZF3RVIZUtvRmUIqOD2depmRxao"/>
+</div>
+<div class="col-span-12 md:col-span-5 h-[400px] rounded-[10px] overflow-hidden custom-glow">
+<img alt="Gallery Image 2" class="w-full h-full object-cover" data-alt="A candid, high-energy scene of a creative design team collaborating in a sun-drenched, open-plan studio. Designers are gathered around a large wooden table covered in vibrant sketches and tablet devices showing bold orange and sky blue interfaces. The atmosphere is productive and exciting, filled with modern office plants and minimalist decor. The overall style is bright and airy, reflecting a professional light-mode design environment with a focus on hobby-inspired energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCViw63khY0mfIzaK2IFCDHxi4xnzRT2MCiIhNhsHVW9gGAgFZyupgnUFkyHZ_b6splH35Ir1q2OcdU81vs4bfMH1QDuHL-txpKU6vzQpbh1JPEPB7t9p7VYuOGV_2RvJ9Y1ukPX40pvCF4wvbXThnWcAu3_RZhavpB3rwZzyIX-ncfEEyjn9iq4dYAv0xziNzmy3hi6hYueHpBCkDlctRrOi4m8sG4UG9t80wq4EaPyLVOPq4X2dKPvWGHHYlEPPC9TcE1YHQ0SoS"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline py-xl">
+<div class="max-w-container_max_width mx-auto px-horizontal_padding flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="font-headline-lg text-headline-lg font-extrabold text-on-surface dark:text-inverse-on-surface">DESIGN.PORTFOLIO</div>
+<div class="flex gap-xl">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Dribbble</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Behance</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">LinkedIn</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors" href="#">Instagram</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Design Portfolio. Crafted with Precision.</p>
+</div>
+</footer>
+</body></html>
